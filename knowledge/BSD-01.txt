@@ -1,33 +1,33 @@
 DOCUMENT ID: BSD-01
-TITLE: Brightleaf Dental Clinic — Business Profile and Services
+TITLE: Bright Smile Dental Clinic — Business Profile and Services
 CATEGORY: Business Profile and Services
-PURPOSE: This document provides the core business identity, background, location, service catalog, target customer profile, enquiry procedures, and common service-related questions and answers for Brightleaf Dental Clinic.
+PURPOSE: This document provides the core business identity, background, location, service catalog, target customer profile, enquiry procedures, and common service-related questions and answers for Bright Smile Dental Clinic.
 SOURCE: Fictional information created for RAG learning.
 VERSION: 1.0
-LAST UPDATED: 2026-12-06
+LAST UPDATED: 2026-12-07
 
 ================================================================================
 1. BUSINESS IDENTITY AND BACKGROUND
 ================================================================================
 
-Business Name: Brightleaf Dental Clinic
+Business Name: Bright Smile Dental Clinic
 Industry: Outpatient General, Preventive, Cosmetic, and Restorative Dentistry
 Location: 420 Cedarcrest Avenue, Suite 204, Meadowvale
 Phone: (555) 014-8320
-Email: reception@brightleafdental.example
-Website and Patient Portal: https://brightleafdental.example
+Email: reception@brightsmiledental.example
+Website and Patient Portal: https://brightsmiledental.example
 
-Brightleaf Dental Clinic is an independent neighborhood dental practice founded in 2018 by Dr. Hannah Sato, DDS, and Dr. Marcus Bennett, DMD. The clinic was established to provide transparent, appointment-driven dental care in a calm outpatient setting without surprise billing or high-pressure treatment plans. Brightleaf Dental Clinic employs two full-time dentists, three registered dental hygienists, and two front-desk patient coordinators.
+Bright Smile Dental Clinic is an independent neighborhood dental practice founded in 2018 by Dr. Hannah Sato, DDS, and Dr. Marcus Bennett, DMD. The clinic was established to provide transparent, appointment-driven dental care in a calm outpatient setting without surprise billing or high-pressure treatment plans. Bright Smile Dental Clinic employs two full-time dentists, three registered dental hygienists, and two front-desk patient coordinators.
 
 ================================================================================
 2. BUSINESS OVERVIEW
 ================================================================================
 
-Brightleaf Dental Clinic delivers preventive checkups, diagnostic digital imaging, tooth-colored fillings, porcelain crowns, dentist-supervised teeth whitening, and same-day urgent dental assessments. Every clinical visit begins with clear upfront fee disclosure and a written treatment summary.
+Bright Smile Dental Clinic delivers preventive checkups, diagnostic digital imaging, tooth-colored fillings, porcelain crowns, dentist-supervised teeth whitening, and same-day urgent dental assessments. Every clinical visit begins with clear upfront fee disclosure and a written treatment summary.
 
-Brightleaf Dental Clinic operates as a fee-for-service dental clinic rather than an in-network insurance clinic. The clinic accepts direct payment from patients and issues itemized superbills containing standard dental procedure codes so insured patients can seek out-of-network reimbursement from their dental insurance providers.
+Bright Smile Dental Clinic operates as a fee-for-service dental clinic rather than an in-network insurance clinic. The clinic accepts direct payment from patients and issues itemized superbills containing standard dental procedure codes so insured patients can seek out-of-network reimbursement from their dental insurance providers.
 
-Brightleaf Dental Clinic does not provide orthodontic braces, clear aligner therapy, dental implants, general anesthesia, intravenous sedation, or complex impacted wisdom tooth surgery. Patients requiring those specialized treatments are referred to partner oral surgery or orthodontic practices in Meadowvale.
+Bright Smile Dental Clinic does not provide orthodontic braces, clear aligner therapy, dental implants, general anesthesia, intravenous sedation, or complex impacted wisdom tooth surgery. Patients requiring those specialized treatments are referred to partner oral surgery or orthodontic practices in Meadowvale.
 
 ================================================================================
 3. SERVICES OFFERED
@@ -40,16 +40,16 @@ The Comprehensive New Patient Dental Exam is a 60-minute initial appointment req
 The Routine Dental Exam and Cleaning is a 45-minute preventive visit recommended every six months for returning patients. A registered dental hygienist removes plaque and tartar above and below the gumline, polishes tooth surfaces, and applies fluoride varnish (included automatically for children aged 4 to 17 and available as an optional add-on for adults aged 18 and older). A dentist then performs a periodic oral checkup to monitor existing dental work and check for early signs of decay.
 
 3.3 Digital Dental X-Rays (Standalone Diagnostic Imaging)
-Digital Dental X-Rays is a 20-minute diagnostic imaging appointment for patients who need updated dental radiographs without a full cleaning or restorative visit. Brightleaf Dental Clinic offers a four-image bitewing X-ray set to detect decay between teeth and a single full-mouth panoramic X-ray to evaluate jaw alignment, tooth roots, and developing teeth. Digital images are available electronically at no extra charge for referral to external specialists.
+Digital Dental X-Rays is a 20-minute diagnostic imaging appointment for patients who need updated dental radiographs without a full cleaning or restorative visit. Bright Smile Dental Clinic offers a four-image bitewing X-ray set to detect decay between teeth and a single full-mouth panoramic X-ray to evaluate jaw alignment, tooth roots, and developing teeth. Digital images are available electronically at no extra charge for referral to external specialists.
 
 3.4 Tooth-Colored Composite Filling
-The Tooth-Colored Composite Filling service is a 45- to 60-minute restorative treatment used to repair cavities, worn enamel, or minor chipped teeth. After numbing the treatment area with local anesthesia, the dentist removes decayed tooth structure and bonds BPA-free, shade-matched composite resin directly to the tooth. Brightleaf Dental Clinic does not place silver amalgam fillings.
+The Tooth-Colored Composite Filling service is a 45- to 60-minute restorative treatment used to repair cavities, worn enamel, or minor chipped teeth. After numbing the treatment area with local anesthesia, the dentist removes decayed tooth structure and bonds BPA-free, shade-matched composite resin directly to the tooth. Bright Smile Dental Clinic does not place silver amalgam fillings.
 
 3.5 Porcelain Dental Crown
 The Porcelain Dental Crown service is a two-visit restorative procedure designed to strengthen and cover teeth with large fractures, deep decay, or prior root canal therapy. During Visit 1 (60 minutes), the dentist shapes the tooth under local anesthesia, takes a digital 3D scan for custom laboratory fabrication, and places a protective temporary crown. During Visit 2 (30 minutes), scheduled 10 business days later, the dentist removes the temporary cap and permanently bonds the custom porcelain crown.
 
 3.6 In-Office Professional Teeth Whitening
-In-Office Professional Teeth Whitening is a 75-minute cosmetic appointment for adults aged 18 and older seeking measurable shade lightening in a single session. A clinician applies a protective gum barrier followed by dentist-supervised hydrogen peroxide whitening gel and a post-treatment desensitizing gel. To ensure whitening is safe, patients must have completed a Comprehensive New Patient Dental Exam or Routine Dental Exam and Cleaning at Brightleaf Dental Clinic within the preceding six months and must have healthy gums and no untreated cavities.
+In-Office Professional Teeth Whitening is a 75-minute cosmetic appointment for adults aged 18 and older seeking measurable shade lightening in a single session. A clinician applies a protective gum barrier followed by dentist-supervised hydrogen peroxide whitening gel and a post-treatment desensitizing gel. To ensure whitening is safe, patients must have completed a Comprehensive New Patient Dental Exam or Routine Dental Exam and Cleaning at Bright Smile Dental Clinic within the preceding six months and must have healthy gums and no untreated cavities.
 
 3.7 Same-Day Urgent Dental Assessment
 The Same-Day Urgent Dental Assessment is a 30-minute focused evaluation reserved for sudden toothaches, facial or gum swelling, cracked or knocked-out teeth, or lost fillings and crowns. The dentist performs a targeted clinical examination, takes one focused periapical X-ray of the affected tooth, and provides immediate pain-relief stabilization, smoothing, temporary cementation, or a prescription as needed. If definitive restorative work such as a composite filling or crown is performed during or after the visit, that treatment is scheduled and billed separately.
@@ -58,7 +58,7 @@ The Same-Day Urgent Dental Assessment is a 30-minute focused evaluation reserved
 4. TARGET CUSTOMERS
 ================================================================================
 
-Brightleaf Dental Clinic serves individuals, families, children aged 4 and older, working professionals, and older adults living or working in Meadowvale and surrounding communities. The clinic is suited for patients who prefer predictable appointment times, transparent pricing without insurance network surprises, and step-free, wheelchair-accessible clinical rooms. Children under age 4 are referred to a pediatric dental specialist.
+Bright Smile Dental Clinic serves individuals, families, children aged 4 and older, working professionals, and older adults living or working in Meadowvale and surrounding communities. The clinic is suited for patients who prefer predictable appointment times, transparent pricing without insurance network surprises, and step-free, wheelchair-accessible clinical rooms. Children under age 4 are referred to a pediatric dental specialist.
 
 ================================================================================
 5. CUSTOMER ENQUIRY PROCEDURES
@@ -67,8 +67,8 @@ Brightleaf Dental Clinic serves individuals, families, children aged 4 and older
 Prospective and existing patients may submit general service enquiries, request appointments, or ask about treatment suitability through three official channels:
 
 1. Telephone Enquiries: Call (555) 014-8320 during clinic operating hours (Monday through Thursday 8:00 AM to 6:00 PM, Friday 8:00 AM to 4:00 PM, and Saturday 9:00 AM to 1:00 PM). Press 1 for urgent dental pain or same-day urgent scheduling, or stay on the line for general reception.
-2. Email Enquiries: Send questions or dental record transfer requests to reception@brightleafdental.example. Patients should avoid including sensitive payment card numbers in email messages.
-3. Online Request Form: Submit an appointment or information request anytime at https://brightleafdental.example using the patient contact form.
+2. Email Enquiries: Send questions or dental record transfer requests to reception@brightsmiledental.example. Patients should avoid including sensitive payment card numbers in email messages.
+3. Online Request Form: Submit an appointment or information request anytime at https://brightsmiledental.example using the patient contact form.
 
 When making a service enquiry, customers should state their full name, whether they are a new or returning patient, the specific service they are interested in, and any urgent symptoms such as pain or swelling.
 
@@ -76,23 +76,23 @@ When making a service enquiry, customers should state their full name, whether t
 6. COMMON QUESTIONS ABOUT THE BUSINESS AND ITS SERVICES
 ================================================================================
 
-Q: What kind of dental clinic is Brightleaf Dental Clinic?
-A: Brightleaf Dental Clinic is an independent outpatient dental practice located at 420 Cedarcrest Avenue, Suite 204, Meadowvale. Founded in 2018, the clinic provides preventive checkups, cleanings, digital X-rays, tooth-colored fillings, porcelain crowns, in-office teeth whitening, and same-day urgent dental assessments.
+Q: What kind of dental clinic is Bright Smile Dental Clinic?
+A: Bright Smile Dental Clinic is an independent outpatient dental practice located at 420 Cedarcrest Avenue, Suite 204, Meadowvale. Founded in 2018, the clinic provides preventive checkups, cleanings, digital X-rays, tooth-colored fillings, porcelain crowns, in-office teeth whitening, and same-day urgent dental assessments.
 
 Q: Do I need a Comprehensive New Patient Dental Exam before getting a cleaning or whitening?
-A: Yes, first-time patients must complete a Comprehensive New Patient Dental Exam so the dentist can assess oral health, gum condition, and baseline X-rays safely. New patients can book the Comprehensive New Patient Dental Exam and a Routine Dental Exam and Cleaning in consecutive appointments, and adults wishing to book In-Office Professional Teeth Whitening must have completed an exam at Brightleaf Dental Clinic within the past six months.
+A: Yes, first-time patients must complete a Comprehensive New Patient Dental Exam so the dentist can assess oral health, gum condition, and baseline X-rays safely. New patients can book the Comprehensive New Patient Dental Exam and a Routine Dental Exam and Cleaning in consecutive appointments, and adults wishing to book In-Office Professional Teeth Whitening must have completed an exam at Bright Smile Dental Clinic within the past six months.
 
-Q: Can my child be seen at Brightleaf Dental Clinic?
-A: Brightleaf Dental Clinic treats children aged 4 and older for exams, cleanings, fluoride varnish, digital X-rays, fillings, and urgent assessments. Children under age 18 must be accompanied by a parent or legal guardian at check-in and throughout their first appointment. Children under age 4 are referred to a pediatric dental specialist.
+Q: Can my child be seen at Bright Smile Dental Clinic?
+A: Bright Smile Dental Clinic treats children aged 4 and older for exams, cleanings, fluoride varnish, digital X-rays, fillings, and urgent assessments. Children under age 18 must be accompanied by a parent or legal guardian at check-in and throughout their first appointment. Children under age 4 are referred to a pediatric dental specialist.
 
-Q: Does Brightleaf Dental Clinic offer braces, clear aligners, or dental implants?
-A: No. Brightleaf Dental Clinic does not provide orthodontic braces, clear aligners, dental implants, general anesthesia, or impacted wisdom tooth surgery. When a patient needs those treatments, Dr. Hannah Sato or Dr. Marcus Bennett provides a clinical summary and refers the patient to a trusted local specialist.
+Q: Does Bright Smile Dental Clinic offer braces, clear aligners, or dental implants?
+A: No. Bright Smile Dental Clinic does not provide orthodontic braces, clear aligners, dental implants, general anesthesia, or impacted wisdom tooth surgery. When a patient needs those treatments, Dr. Hannah Sato or Dr. Marcus Bennett provides a clinical summary and refers the patient to a trusted local specialist.
 
-Q: Are silver metal fillings available at Brightleaf Dental Clinic?
-A: No. Brightleaf Dental Clinic uses BPA-free, tooth-colored composite resin for all dental fillings rather than silver amalgam.
+Q: Are silver metal fillings available at Bright Smile Dental Clinic?
+A: No. Bright Smile Dental Clinic uses BPA-free, tooth-colored composite resin for all dental fillings rather than silver amalgam.
 
-Q: How long does it take to get a porcelain dental crown at Brightleaf Dental Clinic?
+Q: How long does it take to get a porcelain dental crown at Bright Smile Dental Clinic?
 A: Getting a Porcelain Dental Crown requires two appointments spaced 10 business days apart. Visit 1 takes 60 minutes to prepare the tooth, capture a digital 3D scan, and fit a temporary crown; Visit 2 takes 30 minutes to bond the permanent porcelain crown once laboratory fabrication is complete.
 
-Q: Does Brightleaf Dental Clinic accept dental insurance?
-A: Brightleaf Dental Clinic is a fee-for-service clinic and does not bill insurance companies directly. Patients pay at the clinic and receive an itemized superbill with standard procedure codes that they can submit to their insurer for out-of-network reimbursement.
+Q: Does Bright Smile Dental Clinic accept dental insurance?
+A: Bright Smile Dental Clinic is a fee-for-service clinic and does not bill insurance companies directly. Patients pay at the clinic and receive an itemized superbill with standard procedure codes that they can submit to their insurer for out-of-network reimbursement.

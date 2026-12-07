@@ -1,16 +1,16 @@
 DOCUMENT ID: BSD-02
-TITLE: Brightleaf Dental Clinic — Pricing, Payments and Booking Policies
+TITLE: Bright Smile Dental Clinic — Pricing, Payments and Booking Policies
 CATEGORY: Pricing, Payments and Booking Policies
-PURPOSE: This document details the service fees, accepted payment methods, deposit requirements, booking confirmation steps, cancellation and rescheduling rules, refund eligibility, additional charges, and overdue balance policies for Brightleaf Dental Clinic.
+PURPOSE: This document details the service fees, accepted payment methods, deposit requirements, booking confirmation steps, cancellation and rescheduling rules, refund eligibility, additional charges, and overdue balance policies for Bright Smile Dental Clinic.
 SOURCE: Fictional information created for RAG learning.
 VERSION: 1.0
-LAST UPDATED: 2026-12-06
+LAST UPDATED: 2026-12-07
 
 ================================================================================
 1. SERVICE PRICES AND PRICING CONDITIONS
 ================================================================================
 
-All prices at Brightleaf Dental Clinic are quoted in US Dollars ($) and apply per tooth, session, or image set as specified below. Treatment fees are disclosed before clinical care begins.
+All prices at Bright Smile Dental Clinic are quoted in US Dollars ($) and apply per tooth, session, or image set as specified below. Treatment fees are disclosed before clinical care begins.
 
 1.1 Comprehensive New Patient Dental Exam — $145
 The $145 fee covers the 60-minute initial clinical exam, gum health charting, oral cancer screening, and all baseline digital X-rays (bitewing and panoramic images) taken during the first visit. It does not include teeth cleaning.
@@ -28,7 +28,7 @@ A Tooth-Colored Composite Filling costs $210 for a single-surface cavity or repa
 A Porcelain Dental Crown costs $1,150 per tooth. This flat package fee covers Visit 1 tooth preparation, digital 3D scanning, laboratory crown fabrication, the temporary crown, and Visit 2 permanent crown bonding.
 
 1.6 In-Office Professional Teeth Whitening — $395
-In-Office Professional Teeth Whitening costs $395 per 75-minute session for adults aged 18 and older. Patients who have not completed a dental exam at Brightleaf Dental Clinic within the past six months must first book either a Comprehensive New Patient Dental Exam ($145) if new, or a Routine Dental Exam and Cleaning ($165) if returning.
+In-Office Professional Teeth Whitening costs $395 per 75-minute session for adults aged 18 and older. Patients who have not completed a dental exam at Bright Smile Dental Clinic within the past six months must first book either a Comprehensive New Patient Dental Exam ($145) if new, or a Routine Dental Exam and Cleaning ($165) if returning.
 
 1.7 Same-Day Urgent Dental Assessment — $125
 A Same-Day Urgent Dental Assessment costs $125 and covers a 30-minute diagnostic evaluation, one targeted periapical X-ray, and immediate pain-relief stabilization or prescription. Any follow-up restorative procedure such as a Tooth-Colored Composite Filling ($210 or $285) or Porcelain Dental Crown ($1,150) is billed separately at standard rates.
@@ -37,15 +37,15 @@ A Same-Day Urgent Dental Assessment costs $125 and covers a 30-minute diagnostic
 2. PAYMENT METHODS AND INSURANCE BILLING
 ================================================================================
 
-Brightleaf Dental Clinic accepts the following payment methods in person at check-out and for telephone or online booking deposits:
+Bright Smile Dental Clinic accepts the following payment methods in person at check-out and for telephone or online booking deposits:
 - Major credit and debit cards: Visa, Mastercard, and American Express.
 - Contactless mobile wallets: Apple Pay and Google Pay.
 - Health Savings Account (HSA) and Flexible Spending Account (FSA) cards.
 - Exact cash for in-person payments.
 
-Brightleaf Dental Clinic does not accept personal checks, cryptocurrency, or third-party buy-now-pay-later installment apps. No credit card processing surcharge is added to patient bills.
+Bright Smile Dental Clinic does not accept personal checks, cryptocurrency, or third-party buy-now-pay-later installment apps. No credit card processing surcharge is added to patient bills.
 
-Brightleaf Dental Clinic does not submit claims directly to dental insurance companies. Full payment is collected directly from the patient, and the clinic provides an itemized superbill listing standard ADA CDT dental procedure codes immediately at checkout for out-of-network insurance reimbursement.
+Bright Smile Dental Clinic does not submit claims directly to dental insurance companies. Full payment is collected directly from the patient, and the clinic provides an itemized superbill listing standard ADA CDT dental procedure codes immediately at checkout for out-of-network insurance reimbursement.
 
 ================================================================================
 3. DEPOSIT REQUIREMENTS AND PAYMENT SCHEDULES
@@ -66,19 +66,19 @@ A Porcelain Dental Crown ($1,150) is billed in two equal installments:
 4. BOOKING AND CONFIRMATION PROCEDURES
 ================================================================================
 
-Patients may schedule appointments by calling (555) 014-8320, emailing reception@brightleafdental.example, or submitting a slot selection at https://brightleafdental.example. Online requests are reviewed by front-desk staff and confirmed once any required deposit or new-patient intake details are verified.
+Patients may schedule appointments by calling (555) 014-8320, emailing reception@brightsmiledental.example, or submitting a slot selection at https://brightsmiledental.example. Online requests are reviewed by front-desk staff and confirmed once any required deposit or new-patient intake details are verified.
 
-Every confirmed booking generates a written confirmation containing the appointment date, time, clinician, service name, and confirmation reference code via email or SMS. Brightleaf Dental Clinic sends automated appointment reminders 48 hours and 24 hours before the scheduled visit. Patients are asked to reply CONFIRM or contact reception at least 24 hours ahead if changes are needed.
+Every confirmed booking generates a written confirmation containing the appointment date, time, clinician, service name, and confirmation reference code via email or SMS. Bright Smile Dental Clinic sends automated appointment reminders 48 hours and 24 hours before the scheduled visit. Patients are asked to reply CONFIRM or contact reception at least 24 hours ahead if changes are needed.
 
 ================================================================================
 5. CANCELLATION, RESCHEDULING AND NO-SHOW POLICIES
 ================================================================================
 
 5.1 Free Cancellation and Rescheduling Window
-Patients may cancel or reschedule any appointment without penalty by notifying Brightleaf Dental Clinic at least 24 hours before the scheduled start time by phone at (555) 014-8320 or email at reception@brightleafdental.example.
+Patients may cancel or reschedule any appointment without penalty by notifying Bright Smile Dental Clinic at least 24 hours before the scheduled start time by phone at (555) 014-8320 or email at reception@brightsmiledental.example.
 
 5.2 Late Cancellation Fee ($50)
-Cancellations or rescheduling requests received less than 24 hours before the scheduled appointment time incur a $50 late-cancellation fee. Brightleaf Dental Clinic waives this fee once per calendar year for documented sudden medical emergencies or official severe weather closures.
+Cancellations or rescheduling requests received less than 24 hours before the scheduled appointment time incur a $50 late-cancellation fee. Bright Smile Dental Clinic waives this fee once per calendar year for documented sudden medical emergencies or official severe weather closures.
 
 5.3 No-Show and Late-Arrival Forfeiture Fee ($75)
 Missing an appointment without prior notice incurs a $75 no-show fee. In addition, arriving more than 15 minutes late for an appointment when the remaining slot is too short to complete care safely requires rescheduling and incurs the $75 no-show fee.
@@ -94,13 +94,13 @@ For a Porcelain Dental Crown, once Visit 1 tooth preparation and digital scannin
 
 Deposits or prepayments for appointments cancelled at least 24 hours before the scheduled start time are refunded in full within 5 to 7 business days to the original payment card. Eligible refunds on cash deposits are issued by clinic check or card credit.
 
-Completed clinical services—including exams, cleanings, X-rays, fillings, whitening sessions, urgent assessments, and custom dental laboratory work already fabricated—are non-refundable. If a billing discrepancy or duplicate charge is identified, Brightleaf Dental Clinic verifies the ledger and refunds the overcharged amount within 5 business days.
+Completed clinical services—including exams, cleanings, X-rays, fillings, whitening sessions, urgent assessments, and custom dental laboratory work already fabricated—are non-refundable. If a billing discrepancy or duplicate charge is identified, Bright Smile Dental Clinic verifies the ledger and refunds the overcharged amount within 5 business days.
 
 ================================================================================
 7. ADDITIONAL CHARGES
 ================================================================================
 
-Patients should be aware of the following optional or situational fees at Brightleaf Dental Clinic:
+Patients should be aware of the following optional or situational fees at Bright Smile Dental Clinic:
 - Adult Fluoride Varnish Add-On: $30 during a Routine Dental Exam and Cleaning.
 - Physical Records or USB Copy: $25 administrative fee for printed paper charts or physical USB drives of X-rays (electronic email transfers of digital records to another dentist or specialist are provided free of charge).
 - Administrative Late Fee on Overdue Balances: $15 per month on balances unpaid past 30 calendar days.
@@ -111,7 +111,7 @@ Patients should be aware of the following optional or situational fees at Bright
 
 Payment for all completed dental services is due on the day of the appointment unless a written payment arrangement has been approved by the Clinic Manager prior to treatment.
 
-If an account carries an unpaid balance—including an unpaid late-cancellation fee ($50) or no-show fee ($75)—for more than 14 calendar days, Brightleaf Dental Clinic sends an electronic invoice reminder with a secure payment link. Accounts remaining unpaid after 30 calendar days accrue a $15 monthly administrative late fee, and future non-urgent appointment bookings (such as cleanings, fillings, crowns, or whitening) are paused until the outstanding balance is paid in full. Patients with an overdue balance who experience acute dental pain may still book a Same-Day Urgent Dental Assessment provided prior arrears are settled or an approved payment plan is signed at check-in.
+If an account carries an unpaid balance—including an unpaid late-cancellation fee ($50) or no-show fee ($75)—for more than 14 calendar days, Bright Smile Dental Clinic sends an electronic invoice reminder with a secure payment link. Accounts remaining unpaid after 30 calendar days accrue a $15 monthly administrative late fee, and future non-urgent appointment bookings (such as cleanings, fillings, crowns, or whitening) are paused until the outstanding balance is paid in full. Patients with an overdue balance who experience acute dental pain may still book a Same-Day Urgent Dental Assessment provided prior arrears are settled or an approved payment plan is signed at check-in.
 
 ================================================================================
 9. CUSTOMER QUESTIONS ON PRICING, PAYMENTS AND BOOKING
@@ -124,7 +124,7 @@ Q: What deposit is required to book a Porcelain Dental Crown or Teeth Whitening?
 A: A Porcelain Dental Crown ($1,150 total) requires a 50% deposit ($575) at Visit 1 before tooth preparation begins, with the remaining $575 paid at Visit 2. In-Office Professional Teeth Whitening ($395 total) requires a $100 deposit when booking, with $295 due after the session. Routine exams, cleanings, X-rays, fillings, and urgent assessments require no booking deposit.
 
 Q: Can I pay with my HSA or FSA card, or split payments across visits?
-A: Yes. Brightleaf Dental Clinic accepts HSA and FSA cards, Visa, Mastercard, American Express, Apple Pay, Google Pay, and exact cash. Single-visit treatments are paid in full at checkout, while a Porcelain Dental Crown is split into two $575 installments across Visit 1 and Visit 2.
+A: Yes. Bright Smile Dental Clinic accepts HSA and FSA cards, Visa, Mastercard, American Express, Apple Pay, Google Pay, and exact cash. Single-visit treatments are paid in full at checkout, while a Porcelain Dental Crown is split into two $575 installments across Visit 1 and Visit 2.
 
 Q: What happens if I cancel my appointment the same morning?
 A: Cancelling or rescheduling with less than 24 hours' notice incurs a $50 late-cancellation fee. Each patient receives one courtesy waiver per calendar year for documented sudden medical emergencies or official severe weather closures.

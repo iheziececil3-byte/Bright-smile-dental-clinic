@@ -1,16 +1,16 @@
 DOCUMENT ID: BSD-03
-TITLE: Brightleaf Dental Clinic — Operating Hours, Appointments and FAQs
+TITLE: Bright Smile Dental Clinic — Operating Hours, Appointments and FAQs
 CATEGORY: Operating Hours, Appointments and Support
-PURPOSE: This document covers the operating days, opening hours, weekend and public holiday schedules, appointment check-in procedures, walk-in rules, customer support channels, expected response times, operational limitations, and frequently asked questions for Brightleaf Dental Clinic.
+PURPOSE: This document covers the operating days, opening hours, weekend and public holiday schedules, appointment check-in procedures, walk-in rules, customer support channels, expected response times, operational limitations, and frequently asked questions for Bright Smile Dental Clinic.
 SOURCE: Fictional information created for RAG learning.
 VERSION: 1.0
-LAST UPDATED: 2026-12-06
+LAST UPDATED: 2026-12-07
 
 ================================================================================
 1. OPERATING DAYS AND OPENING HOURS
 ================================================================================
 
-Brightleaf Dental Clinic is open six days a week at 420 Cedarcrest Avenue, Suite 204, Meadowvale:
+Bright Smile Dental Clinic is open six days a week at 420 Cedarcrest Avenue, Suite 204, Meadowvale:
 
 - Monday: 8:00 AM to 6:00 PM (last routine appointment starts at 5:00 PM)
 - Tuesday: 8:00 AM to 6:00 PM (last routine appointment starts at 5:00 PM)
@@ -27,10 +27,10 @@ Telephone lines are staffed throughout all published clinic opening hours.
 ================================================================================
 
 2.1 Saturday Operations
-Brightleaf Dental Clinic opens on Saturdays from 9:00 AM to 1:00 PM for scheduled preventive, restorative, and cosmetic appointments as well as one reserved Saturday same-day urgent care slot at 12:00 PM. Patients seeking the Saturday urgent slot should call (555) 014-8320 starting at 8:45 AM.
+Bright Smile Dental Clinic opens on Saturdays from 9:00 AM to 1:00 PM for scheduled preventive, restorative, and cosmetic appointments as well as one reserved Saturday same-day urgent care slot at 12:00 PM. Patients seeking the Saturday urgent slot should call (555) 014-8320 starting at 8:45 AM.
 
 2.2 Sundays and Public Holidays
-Brightleaf Dental Clinic is closed every Sunday and on all six observed public holidays: New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving Day, and Christmas Day. On the business day immediately preceding a public holiday, the clinic closes early at 3:00 PM.
+Bright Smile Dental Clinic is closed every Sunday and on all six observed public holidays: New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving Day, and Christmas Day. On the business day immediately preceding a public holiday, the clinic closes early at 3:00 PM.
 
 When the clinic is closed on Sundays or public holidays, callers to (555) 014-8320 hear an after-hours greeting instructing patients with severe facial swelling, uncontrolled bleeding, or jaw trauma to go to the nearest hospital emergency department. Non-urgent voicemails and emails received during closures are answered on the next business day.
 
@@ -39,13 +39,13 @@ When the clinic is closed on Sundays or public holidays, callers to (555) 014-83
 ================================================================================
 
 3.1 Check-In and Arrival Times
-New patients must arrive 15 minutes before their scheduled appointment time to verify photo identification and complete medical history and consent forms (unless completed online beforehand via https://brightleafdental.example). Returning patients should arrive 5 to 10 minutes early to confirm any changes in medications or contact details.
+New patients must arrive 15 minutes before their scheduled appointment time to verify photo identification and complete medical history and consent forms (unless completed online beforehand via https://brightsmiledental.example). Returning patients should arrive 5 to 10 minutes early to confirm any changes in medications or contact details.
 
 3.2 What to Bring to an Appointment
-Patients attending Brightleaf Dental Clinic should bring:
+Patients attending Bright Smile Dental Clinic should bring:
 - A valid government-issued photo ID.
 - A current list of prescription medications, supplements, and allergies.
-- Copies of any dental X-rays taken within the past 12 months at another clinic (or request their prior dentist to email them to reception@brightleafdental.example before the visit).
+- Copies of any dental X-rays taken within the past 12 months at another clinic (or request their prior dentist to email them to reception@brightsmiledental.example before the visit).
 - An accepted payment method (Visa, Mastercard, American Express, Apple Pay, Google Pay, HSA/FSA card, or exact cash).
 
 3.3 Minors and Accompanying Guardians
@@ -58,54 +58,54 @@ Patients arriving up to 10 minutes after their scheduled start time are accommod
 4. WALK-IN ARRANGEMENTS
 ================================================================================
 
-Routine services at Brightleaf Dental Clinic—including Comprehensive New Patient Dental Exams, Routine Dental Exams and Cleanings, Digital Dental X-Rays, Tooth-Colored Composite Fillings, Porcelain Dental Crowns, and In-Office Professional Teeth Whitening—are strictly by advance appointment. Routine walk-ins are not accepted.
+Routine services at Bright Smile Dental Clinic—including Comprehensive New Patient Dental Exams, Routine Dental Exams and Cleanings, Digital Dental X-Rays, Tooth-Colored Composite Fillings, Porcelain Dental Crowns, and In-Office Professional Teeth Whitening—are strictly by advance appointment. Routine walk-ins are not accepted.
 
-For sudden dental emergencies, Brightleaf Dental Clinic holds two Same-Day Urgent Dental Assessment ($125) slots each weekday (11:30 AM and 4:00 PM Monday through Thursday; 11:30 AM and 2:30 PM on Friday) and one slot on Saturday (12:00 PM). Patients should call (555) 014-8320 starting at 8:00 AM on weekdays (8:45 AM on Saturday) to claim a same-day urgent slot before travelling to the clinic. Unannounced walk-ins with urgent symptoms are seen only if one of the daily urgent slots remains unbooked.
+For sudden dental emergencies, Bright Smile Dental Clinic holds two Same-Day Urgent Dental Assessment ($125) slots each weekday (11:30 AM and 4:00 PM Monday through Thursday; 11:30 AM and 2:30 PM on Friday) and one slot on Saturday (12:00 PM). Patients should call (555) 014-8320 starting at 8:00 AM on weekdays (8:45 AM on Saturday) to claim a same-day urgent slot before travelling to the clinic. Unannounced walk-ins with urgent symptoms are seen only if one of the daily urgent slots remains unbooked.
 
 ================================================================================
 5. CUSTOMER SUPPORT PROCEDURES AND RESPONSE TIMES
 ================================================================================
 
-Brightleaf Dental Clinic provides patient support through phone, email, and the online portal:
+Bright Smile Dental Clinic provides patient support through phone, email, and the online portal:
 
 - Phone Support at (555) 014-8320: Answered live during clinic hours. If all reception lines are busy, voicemails left during operating hours are returned within 2 business hours. After-hours voicemails are returned by 10:00 AM on the next business day.
-- Email Support at reception@brightleafdental.example and Online Form at https://brightleafdental.example: Enquiries about appointments, services, or record transfers are answered within 1 business day (typically within 4 business hours Monday through Friday).
-- Billing and Superbill Support: Itemized superbills are handed out or emailed immediately at checkout. Follow-up requests for duplicate superbills, itemized receipts, or balance questions sent to reception@brightleafdental.example are answered within 2 business days.
+- Email Support at reception@brightsmiledental.example and Online Form at https://brightsmiledental.example: Enquiries about appointments, services, or record transfers are answered within 1 business day (typically within 4 business hours Monday through Friday).
+- Billing and Superbill Support: Itemized superbills are handed out or emailed immediately at checkout. Follow-up requests for duplicate superbills, itemized receipts, or balance questions sent to reception@brightsmiledental.example are answered within 2 business days.
 
 ================================================================================
 6. OPERATIONAL EXCEPTIONS AND LIMITATIONS
 ================================================================================
 
 6.1 Clinical Limitations and Medical Clearances
-Brightleaf Dental Clinic treats patients aged 4 and older and does not perform orthodontic braces, clear aligners, dental implants, general anesthesia, IV sedation, or complex impacted wisdom tooth surgery. Patients with artificial heart valves, recent joint replacements, uncontrolled hypertension, or blood-thinning medications may be asked to provide written medical clearance from their physician prior to fillings, deep cleanings, or crown preparation.
+Bright Smile Dental Clinic treats patients aged 4 and older and does not perform orthodontic braces, clear aligners, dental implants, general anesthesia, IV sedation, or complex impacted wisdom tooth surgery. Patients with artificial heart valves, recent joint replacements, uncontrolled hypertension, or blood-thinning medications may be asked to provide written medical clearance from their physician prior to fillings, deep cleanings, or crown preparation.
 
 6.2 Accessibility and Language Assistance
-Brightleaf Dental Clinic (Suite 204) provides elevator access, step-free corridors, and wheelchair-accessible treatment rooms. Appointments are conducted in English; Spanish-language front-desk and check-in assistance is available Monday through Friday if requested at the time of booking.
+Bright Smile Dental Clinic (Suite 204) provides elevator access, step-free corridors, and wheelchair-accessible treatment rooms. Appointments are conducted in English; Spanish-language front-desk and check-in assistance is available Monday through Friday if requested at the time of booking.
 
 6.3 Weather and Utility Disruptions
-If severe weather or building utility outages force Brightleaf Dental Clinic to close or reduce hours, front-desk staff notify affected patients by phone and SMS at least 2 hours before their appointment time whenever possible. Late-cancellation fees are waived during official clinic closures, and displaced patients receive priority rebooking.
+If severe weather or building utility outages force Bright Smile Dental Clinic to close or reduce hours, front-desk staff notify affected patients by phone and SMS at least 2 hours before their appointment time whenever possible. Late-cancellation fees are waived during official clinic closures, and displaced patients receive priority rebooking.
 
 ================================================================================
 7. FREQUENTLY ASKED QUESTIONS AND ANSWERS
 ================================================================================
 
-Q: What are Brightleaf Dental Clinic's opening hours during the week and on weekends?
-A: Brightleaf Dental Clinic is open Monday through Thursday from 8:00 AM to 6:00 PM, Friday from 8:00 AM to 4:00 PM, and Saturday from 9:00 AM to 1:00 PM. The clinic is closed on Sundays and on six observed public holidays (New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving Day, and Christmas Day).
+Q: What are Bright Smile Dental Clinic's opening hours during the week and on weekends?
+A: Bright Smile Dental Clinic is open Monday through Thursday from 8:00 AM to 6:00 PM, Friday from 8:00 AM to 4:00 PM, and Saturday from 9:00 AM to 1:00 PM. The clinic is closed on Sundays and on six observed public holidays (New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving Day, and Christmas Day).
 
 Q: Can I walk in without an appointment for a teeth cleaning or dental exam?
 A: No. All routine dental exams, cleanings, X-rays, fillings, crowns, and teeth whitening sessions require a confirmed advance appointment. Walk-in availability is limited strictly to unbooked Same-Day Urgent Dental Assessment slots.
 
 Q: What should I do if I have a sudden toothache or broken tooth today?
-A: Call Brightleaf Dental Clinic at (555) 014-8320 starting at 8:00 AM Monday through Friday (or 8:45 AM on Saturday) and press 1 to reserve one of the clinic's reserved Same-Day Urgent Dental Assessment ($125) slots. If you experience severe facial swelling, difficulty breathing, or uncontrolled bleeding on a Sunday or public holiday, go immediately to the nearest hospital emergency room.
+A: Call Bright Smile Dental Clinic at (555) 014-8320 starting at 8:00 AM Monday through Friday (or 8:45 AM on Saturday) and press 1 to reserve one of the clinic's reserved Same-Day Urgent Dental Assessment ($125) slots. If you experience severe facial swelling, difficulty breathing, or uncontrolled bleeding on a Sunday or public holiday, go immediately to the nearest hospital emergency room.
 
 Q: How early should I arrive for my appointment, and what happens if I am late?
 A: New patients should arrive 15 minutes early, and returning patients should arrive 5 to 10 minutes early. If you arrive more than 15 minutes late, your appointment must be rescheduled to avoid delaying other patients, and a $75 no-show fee applies.
 
 Q: How quickly will someone reply if I email or leave a voicemail?
-A: Voicemails left during clinic hours are returned within 2 business hours, and after-hours voicemails are returned by 10:00 AM the next business day. Emails sent to reception@brightleafdental.example are answered within 1 business day, and billing or superbill enquiries are answered within 2 business days.
+A: Voicemails left during clinic hours are returned within 2 business hours, and after-hours voicemails are returned by 10:00 AM the next business day. Emails sent to reception@brightsmiledental.example are answered within 1 business day, and billing or superbill enquiries are answered within 2 business days.
 
-Q: Is Brightleaf Dental Clinic wheelchair accessible?
+Q: Is Bright Smile Dental Clinic wheelchair accessible?
 A: Yes. Suite 204 at 420 Cedarcrest Avenue is reachable by elevator, features step-free entry, and includes wheelchair-accessible treatment rooms.
 
 Q: What if I already had dental X-rays taken at another dentist recently?
-A: If you had digital dental X-rays taken within the past 12 months, ask your previous dental office to email them to reception@brightleafdental.example before your visit or bring a copy with you. The dentist will review them to avoid unnecessary repeat X-rays whenever clinically appropriate.
+A: If you had digital dental X-rays taken within the past 12 months, ask your previous dental office to email them to reception@brightsmiledental.example before your visit or bring a copy with you. The dentist will review them to avoid unnecessary repeat X-rays whenever clinically appropriate.

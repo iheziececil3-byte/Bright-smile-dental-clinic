@@ -1,4 +1,4 @@
-// Prisma schema for Brightleaf Dental Clinic.
+// Prisma schema for Bright Smile Dental Clinic.
 // PostgreSQL datasource URL is supplied via DATABASE_URL in prisma7.config.ts.
 
 generator client {
@@ -23,11 +23,12 @@ model Card {
 }
 
 model Chunk {
-  id       String @id @default(cuid())
-  cardId   String
-  position Int
-  content  String
-  card     Card   @relation(fields: [cardId], references: [id], onDelete: Cascade)
+  id        String                       @id @default(cuid())
+  cardId    String
+  position  Int
+  content   String
+  embedding Unsupported("vector(768)")?
+  card      Card                         @relation(fields: [cardId], references: [id], onDelete: Cascade)
 
   @@unique([cardId, position])
   @@index([cardId])
